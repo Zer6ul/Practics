@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/layout_bg"
+    tools:context=".Menu">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/menu_profile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/vuttion_yellow"
+            android:onClick="menu_profile"
+            android:text="@string/menu_profile" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/menu_media"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/vuttion_yellow"
+            android:onClick="menu_media"
+            android:text="@string/menu_media" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/menu_random"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/vuttion_yellow"
+            android:onClick="menu_random1"
+            android:text="@string/menu_random" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/menu_exit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="70dp"
+            android:background="@drawable/buttion_green"
+            android:onClick="menu_exit"
+            android:text="@string/menu_exit" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

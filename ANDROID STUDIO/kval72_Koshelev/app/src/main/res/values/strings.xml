@@ -1,0 +1,30 @@
+<resources>
+
+    <string name="app_name">Квал25_72</string>
+
+    <string name="splash_name">HELLO</string>
+
+    <string name="menu_profile">Профиль</string>
+    <string name="menu_media">Медиа</string>
+    <string name="menu_random">Рандом</string>
+    <string name="menu_exit">ВЫХОД</string>
+
+    <string name="profile_name">Имя</string>
+    <string name="profile_nick">Ник</string>
+    <string name="profile_bday">День рождения</string>
+    <string name="profile_email">E-mail</string>
+
+    <string name="media_video">Видео</string>
+    <string name="media_audio">Аудио</string>
+    <string name="media_stop">Стоп</string>
+    <string name="media_play">Запуск</string>
+    <string name="media_pause">Пауза</string>
+
+    <string name="random_plus">+</string>
+    <string name="random_minus">-</string>
+    <string name="random_setrandom">Получить рандомное</string>
+    <string name="random_getrandom">Это случайное число между 0 и 1%d</string>
+
+    <string name="random_heading">Это случайное число между 0 и %1d.</string>
+
+</resources>
